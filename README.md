@@ -7,7 +7,7 @@ TQI Checker.py – Main program that scans essay text and highlights key feature
 
 techniques.txt – Custom list of literary and linguistic techniques.
 
-inference-synonyms.txt – List of inference-related keywords and phrases.
+inference_synonyms.txt – List of inference-related keywords and phrases.
 
 ## 🛠 Built With
 
